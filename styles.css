@@ -1,0 +1,154 @@
+:root {
+  --bg: #161616;
+  --panel: #23201d;
+  --surface: #2d2926;
+
+  --olive: #7b8b6f;
+  --sand: #c2b59b;
+  --clay: #8b6f5a;
+
+  --text: #ebe6dc;
+  --muted: #b3aa9c;
+}
+
+body {
+  background:
+    radial-gradient(circle at top,
+      rgba(123,139,111,0.08),
+      transparent 32%),
+    linear-gradient(180deg,
+      #1a1816 0%,
+      var(--bg) 100%);
+
+  color: var(--text);
+
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.hero {
+  position: relative;
+  padding: 3.5rem 0 2.5rem;
+  overflow: hidden;
+
+  background:
+    linear-gradient(135deg,
+      #272320,
+      #1a1816);
+
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(circle at 15% 20%,
+      rgba(123,139,111,.12),
+      transparent 35%),
+
+    radial-gradient(circle at 85% 35%,
+      rgba(194,181,155,.10),
+      transparent 30%),
+
+    radial-gradient(circle at 50% 80%,
+      rgba(139,111,90,.12),
+      transparent 35%);
+}
+
+.viz-card {
+  background:
+    linear-gradient(180deg,
+      rgba(45,41,38,.95),
+      rgba(31,28,25,.98));
+
+  border: 1px solid rgba(255,255,255,.06);
+
+  border-radius: 18px;
+
+  box-shadow: 0 12px 30px rgba(0,0,0,.28);
+
+  padding: 1.2rem;
+}
+
+.viz {
+  min-height: 320px;
+}
+
+h1,
+h3 {
+  color: #f5f1e8;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+label {
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+#insightCards .insight {
+  background: rgba(255,255,255,.03);
+
+  border-left: 4px solid var(--olive);
+
+  border-radius: 10px;
+
+  padding: .85rem;
+  margin-bottom: .8rem;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+
+  padding: 8px 10px;
+
+  background: rgba(22,22,22,.96);
+
+  border: 1px solid rgba(255,255,255,.12);
+
+  border-radius: 8px;
+
+  color: #fff;
+
+  font-size: 12px;
+}
+
+svg text {
+  fill: #d9d2c6;
+  font-size: 11px;
+}
+
+.btn-success {
+  background-color: #7b8b6f;
+  border-color: #7b8b6f;
+}
+
+.btn-danger {
+  background-color: #8b6f5a;
+  border-color: #8b6f5a;
+}
+
+.footer {
+  border-top: 1px solid rgba(255,255,255,.08);
+
+  color: var(--muted);
+
+  background: #1b1917;
+}
+
+.footer a {
+  color: var(--sand);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .viz {
+    min-height: 280px;
+  }
+}
